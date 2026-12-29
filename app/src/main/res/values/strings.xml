@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">EditVerse Studio</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_projects">Projects</string>
+    <string name="studio_tagline">Create video, motion, design &amp; audio in one pocket suite</string>
+    <string name="tool_video_title">Video Cut</string>
+    <string name="tool_video_sub">Timeline • Speed • Color</string>
+    <string name="tool_motion_title">Motion FX</string>
+    <string name="tool_motion_sub">Keyframes • Curves • Glow</string>
+    <string name="tool_design_title">Design Canvas</string>
+    <string name="tool_design_sub">Layers • Type • Posters</string>
+    <string name="tool_audio_title">Audio Pro</string>
+    <string name="tool_audio_sub">Mixer • 5-Band EQ • Synth</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_export">Export</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_back">Back</string>
+    <string name="continue_editing">Continue Editing</string>
+    <string name="search_projects">Search projects…</string>
+    <string name="empty_projects_title">No projects yet</string>
+    <string name="empty_projects_sub">Launch any studio above or pick a template to start creating.</string>
+    <string name="export_success">Saved to Pictures/EditVerse Studio</string>
+    <string name="export_failed">Could not export image. Please try again.</string>
+</resources>
